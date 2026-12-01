@@ -1,3 +1,4 @@
+![mnnist animation](mnist3d-animation.GIF)
 # MNIST 3D CNN demo
 
 A person draws a digit (0–9) on a tablet. The CNN on your PC identifies the digit.
@@ -7,7 +8,6 @@ and then the decision.
 You can use one device for the drawing and the animation. You can also use a tablet
 for the drawing and a big screen for the animation.
 
-![mnnist animation](mnist3d-animation.GIF)
 
 ## Parts
 
