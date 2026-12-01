@@ -7,6 +7,8 @@ and then the decision.
 You can use one device for the drawing and the animation. You can also use a tablet
 for the drawing and a big screen for the animation.
 
+!(mnist3d-animation.GIF)
+
 ## Parts
 
 | File | Function |
